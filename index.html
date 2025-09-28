@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGB PAINT - Quality You Can Trust</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+    header { background: #004aad; color: white; padding: 20px; position: sticky; top: 0; z-index: 1000; }
+    header nav { display: flex; justify-content: space-between; align-items: center; }
+    header nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    header nav a:hover { text-decoration: underline; }
+    .hero { height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581092915940-5a7b5f4a7d57?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center/cover; color: white; }
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+    .btn { background: #f9a825; color: white; padding: 12px 24px; border: none; cursor: pointer; border-radius: 5px; font-size: 1rem; }
+    .btn:hover { background: #ff6f00; }
+    section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+    section h2 { text-align: center; margin-bottom: 40px; color: #004aad; }
+    .about p { max-width: 800px; margin: auto; text-align: center; font-size: 1.1rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .product { background: #f4f4f4; padding: 20px; border-radius: 10px; text-align: center; transition: 0.3s; }
+    .product:hover { transform: translateY(-5px); box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    .why { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .why div { flex: 1 1 250px; background: #e3f2fd; padding: 20px; border-radius: 10px; text-align: center; }
+    .contact form { max-width: 600px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+    .contact input, .contact textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+    .contact button { background: #004aad; color: white; padding: 12px; border: none; cursor: pointer; border-radius: 5px; }
+    .contact button:hover { background: #003080; }
+    footer { background: #222; color: #bbb; text-align: center; padding: 20px 0; margin-top: 40px; }
+    @media (max-width: 700px) {
+      .hero h1 { font-size: 2.2rem; }
+      section { padding: 30px 10px; }
+      .why { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div style="font-size:1.5rem; font-weight:bold;">AGB PAINT</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Quality You Can Trust</h1>
+    <p>Premium paints and coatings for every surface. Innovation, durability, and brilliant color in every can.</p>
+    <a href="#contact"><button class="btn">Get a Quote</button></a>
+  </section>
+  <section id="about" class="about">
+    <h2>About AGB PAINT</h2>
+    <p>
+      With decades of experience, AGB Paint delivers top-tier paints and coatings that stand the test of time. Our mission is to brighten your spaces with products that blend vibrant color, long-lasting protection, and environmentally conscious formulas. We serve professionals and homeowners alike, ensuring satisfaction in every project.
+    </p>
+  </section>
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product">
+        <h3>Interior Wall Paint</h3>
+        <p>Rich color, excellent coverage, and easy application. Designed for a flawless, washable finish.</p>
+      </div>
+      <div class="product">
+        <h3>Exterior Paint</h3>
+        <p>Weather-resistant and fade-proof. Protects your home against sun, rain, and time itself.</p>
+      </div>
+      <div class="product">
+        <h3>Primers & Undercoats</h3>
+        <p>Ensure a perfect base and extend the life of your top coats. Suitable for all surfaces.</p>
+      </div>
+      <div class="product">
+        <h3>Specialty Finishes</h3>
+        <p>From metallics to chalkboards, explore creative possibilities with our specialty finishes.</p>
+      </div>
+    </div>
+  </section>
+  <section id="why">
+    <h2>Why Choose Us?</h2>
+    <div class="why">
+      <div>
+        <h4>Trusted Expertise</h4>
+        <p>Years of paint industry experience and a passion for quality.</p>
+      </div>
+      <div>
+        <h4>Eco-Friendly</h4>
+        <p>Low-VOC and sustainable formulas for a greener planet.</p>
+      </div>
+      <div>
+        <h4>Custom Solutions</h4>
+        <p>Color matching and tailored products for every project.</p>
+      </div>
+      <div>
+        <h4>Excellent Support</h4>
+        <p>Friendly advice and expert guidance throughout your painting journey.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <footer>
+    &copy; 2025 AGB PAINT. All rights reserved.
+  </footer>
+</body>
+</html>
